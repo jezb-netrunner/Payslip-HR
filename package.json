@@ -12,28 +12,28 @@
     "test:edge": "vitest run --config supabase/functions/tests/vitest.config.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/figtree": "^5.3.0",
-    "@supabase/supabase-js": "^2.119.0",
-    "@tailwindcss/vite": "^4.3.4",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@supabase/supabase-js": "^2.120.1",
+    "@tailwindcss/vite": "^4.3.5",
     "date-fns": "^4.4.0",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.9",
-    "lucide-react": "^1.70.0",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.5",
-    "recharts": "^3.10.1",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.2.1",
-    "oxlint": "^1.91.0",
-    "typescript": "~7.0.2",
-    "vite": "^8.3.6",
-    "vitest": "^5.1.0"
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }
